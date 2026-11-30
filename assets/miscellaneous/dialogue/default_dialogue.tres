@@ -23,17 +23,9 @@ scene = ExtResource("3_jv7u8")
 script = ExtResource("2_tipmr")
 scene = ExtResource("4_f7idv")
 
-[sub_resource type="Resource" id="Resource_jv7u8"]
+[sub_resource type="Resource" id="Resource_tipmr"]
 script = ExtResource("2_tipmr")
-scene = ExtResource("10_tipmr")
-overrides = {
-"box_distance": "10.0",
-"box_panel": "\"res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Textbox/vn_textbox_name_label_panel.tres\"",
-"box_size": "Vector2(400, 80)",
-"name_label_use_global_size": "false",
-"portrait_stretch_factor": "0.05",
-"text_use_global_size": "false"
-}
+scene = ExtResource("9_bvvjq")
 
 [sub_resource type="Resource" id="Resource_am1h5"]
 script = ExtResource("2_tipmr")
@@ -47,9 +39,26 @@ scene = ExtResource("6_vhrg7")
 script = ExtResource("2_tipmr")
 scene = ExtResource("7_vi2c2")
 
-[sub_resource type="Resource" id="Resource_tipmr"]
+[sub_resource type="Resource" id="Resource_jv7u8"]
 script = ExtResource("2_tipmr")
-scene = ExtResource("9_bvvjq")
+scene = ExtResource("10_tipmr")
+overrides = {
+"box_distance": "10.0",
+"box_modulate_custom_color": "Color(1, 1, 1, 1)",
+"box_modulate_global_color": "false",
+"box_panel": "\"res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbox_Without_Portrait/default_dialogue_box.tres\"",
+"box_size": "Vector2(400, 80)",
+"custom_normal_font": "\"res://assets/miscellaneous/fonts/merriweather/static/Merriweather_24pt-Bold.ttf\"",
+"name_label_color_mode": "2",
+"name_label_custom_color": "Color(1, 0.8666667, 0, 1)",
+"name_label_customfont": "\"res://assets/miscellaneous/fonts/RockSalt-Regular.ttf\"",
+"name_label_use_global_font": "false",
+"name_label_use_global_size": "false",
+"portrait_stretch_factor": "0.05",
+"text_custom_color": "Color(1, 0.8666667, 0, 1)",
+"text_use_global_color": "false",
+"text_use_global_size": "false"
+}
 
 [resource]
 script = ExtResource("10_q8a2x")
