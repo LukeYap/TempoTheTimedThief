@@ -1,4 +1,4 @@
-join Atto left [animation="Slide From Left"]
+join Atto leftmost [animation="Slide From Left"]
 Atto: Where would you like to go?
 label show_scene
 leave Atto [animation="Instant Out"]

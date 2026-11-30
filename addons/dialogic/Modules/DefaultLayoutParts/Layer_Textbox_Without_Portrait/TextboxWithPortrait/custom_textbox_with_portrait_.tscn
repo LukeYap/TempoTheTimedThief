@@ -26,29 +26,25 @@ box_panel = "res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbox_With
 
 [node name="Anchor" type="Control" parent="." unique_id=734727101]
 layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
+anchors_preset = 15
+anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
-grow_vertical = 0
+grow_vertical = 2
 mouse_filter = 2
 
 [node name="Panel" type="PanelContainer" parent="Anchor" unique_id=1800887369]
 unique_name_in_owner = true
 self_modulate = Color(0.533333, 0.376471, 0.176471, 1)
 layout_mode = 1
-anchors_preset = 7
-anchor_left = 0.5
+anchors_preset = 3
+anchor_left = 1.0
 anchor_top = 1.0
-anchor_right = 0.5
+anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -250.0
-offset_top = -200.0
-offset_right = 250.0
-offset_bottom = -50.0
-grow_horizontal = 2
+offset_left = -350.0
+offset_top = -80.0
+grow_horizontal = 0
 grow_vertical = 0
 mouse_filter = 2
 
@@ -59,7 +55,6 @@ theme_override_constants/separation = 15
 
 [node name="PortraitPanel" type="Panel" parent="Anchor/Panel/HBox" unique_id=1942071493]
 unique_name_in_owner = true
-visible = false
 clip_children = 1
 layout_mode = 2
 size_flags_horizontal = 3

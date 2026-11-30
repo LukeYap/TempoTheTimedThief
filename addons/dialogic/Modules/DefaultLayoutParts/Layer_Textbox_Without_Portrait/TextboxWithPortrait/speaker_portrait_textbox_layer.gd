@@ -85,15 +85,20 @@ func _apply_export_overrides() -> void:
 
 	## BOX SETTINGS
 	var panel: PanelContainer = %Panel
+	var portrait_panel: Panel = %PortraitPanel
 	if box_modulate_global_color:
 		panel.self_modulate = get_global_setting(&'bg_color', box_modulate_custom_color)
 	else:
 		panel.self_modulate = box_modulate_custom_color
 	panel.size = box_size
-	panel.position = Vector2(-box_size.x/2, -box_size.y-box_distance)
+	panel.position = Vector2(-box_size.x-box_distance, -box_size.y-box_distance)
+	portrait_panel.size_flags_stretch_ratio = portrait_stretch_factor
 
 	var stylebox: StyleBox = load(box_panel)
 	panel.add_theme_stylebox_override(&'panel', stylebox)
+	
+	## PORTRAIT SETTINGS
+	portrait_panel.get_parent().move_child(portrait_panel, portrait_position)
 
 	## NAME LABEL SETTINGS
 	var name_label: DialogicNode_NameLabel = %DialogicNode_NameLabel
