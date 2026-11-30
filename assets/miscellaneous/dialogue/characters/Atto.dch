@@ -15,7 +15,7 @@
 &"display_name": "Atto",
 &"mirror": false,
 &"nicknames": [""],
-&"offset": Vector2(25, 0),
+&"offset": Vector2(14, 0),
 &"portraits": {
 "Normal": {
 "export_overrides": {
@@ -28,5 +28,5 @@
 "scene": "res://addons/dialogic/Modules/Character/default_portrait.tscn"
 }
 },
-&"scale": 0.75
+&"scale": 0.5
 }

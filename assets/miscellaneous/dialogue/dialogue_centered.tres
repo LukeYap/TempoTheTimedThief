@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cqpb3ie51rwl5" path="res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.tscn" id="1_xuiib"]
 [ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_4q13i"]
+[ext_resource type="PackedScene" uid="uid://cy1y14inwkplb" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Portraits/vn_portrait_layer.tscn" id="4_axe4q"]
 [ext_resource type="PackedScene" uid="uid://c1j30lgjeornn" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbox_Without_Portrait_Centered/TextboxWithPortrait/custom_textbox_with_portrait_.tscn" id="10_4q13i"]
 [ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="10_obvgy"]
 
@@ -17,7 +18,7 @@ overrides = {
 "box_modulate_custom_color": "Color(1, 1, 1, 1)",
 "box_modulate_global_color": "false",
 "box_panel": "\"res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbox_Without_Portrait/default_dialogue_box.tres\"",
-"box_size": "Vector2(550, 80)",
+"box_size": "Vector2(400, 80)",
 "custom_normal_font": "\"res://assets/miscellaneous/fonts/merriweather/static/Merriweather_24pt-Bold.ttf\"",
 "name_label_use_global_size": "false",
 "text_custom_color": "Color(1, 0.8666667, 0, 1)",
@@ -26,12 +27,17 @@ overrides = {
 "use_global_fonts": "false"
 }
 
+[sub_resource type="Resource" id="Resource_wppaf"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("4_axe4q")
+
 [resource]
 script = ExtResource("10_obvgy")
 name = "dialogue_centered"
-layer_list = Array[String](["17"])
+layer_list = Array[String](["17", "10"])
 layer_info = {
 "": SubResource("Resource_7yh5o"),
+"10": SubResource("Resource_wppaf"),
 "17": SubResource("Resource_xuiib")
 }
-metadata/_latest_layer = "17"
+metadata/_latest_layer = "10"

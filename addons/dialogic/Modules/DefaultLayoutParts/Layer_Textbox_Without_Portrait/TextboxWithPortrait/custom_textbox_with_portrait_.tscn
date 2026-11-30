@@ -5,14 +5,6 @@
 [ext_resource type="Script" uid="uid://dsn3yb5c2t42" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbox_Without_Portrait/TextboxWithPortrait/custom_node_dialog_text.gd" id="3_e6a6r"]
 [ext_resource type="Script" uid="uid://dpv2dfiv5dhmr" path="res://addons/dialogic/Modules/Text/node_type_sound.gd" id="5_sr2qw"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dmg1w"]
-bg_color = Color(0.254902, 0.254902, 0.254902, 1)
-skew = Vector2(0.073, 0)
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
-
 [node name="TextboxWithSpeakerPortrait" type="Control" unique_id=1114094937]
 layout_mode = 3
 anchors_preset = 15
@@ -46,44 +38,6 @@ offset_left = -350.0
 offset_top = -80.0
 grow_horizontal = 0
 grow_vertical = 0
-mouse_filter = 2
-
-[node name="HBox" type="HBoxContainer" parent="Anchor/Panel" unique_id=2044797712]
-layout_mode = 2
-mouse_filter = 2
-theme_override_constants/separation = 15
-
-[node name="PortraitPanel" type="Panel" parent="Anchor/Panel/HBox" unique_id=1942071493]
-unique_name_in_owner = true
-visible = false
-clip_children = 1
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_stretch_ratio = 0.3
-mouse_filter = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_dmg1w")
-
-[node name="PortraitBackgroundColor" type="ColorRect" parent="Anchor/Panel/HBox/PortraitPanel" unique_id=1525845813]
-unique_name_in_owner = true
-visible = false
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -7.0
-offset_top = -3.0
-offset_right = 7.0
-offset_bottom = 3.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-color = Color(0, 0, 0, 0.231373)
-
-[node name="DialogicNode_PortraitContainer" type="Control" parent="Anchor/Panel/HBox/PortraitPanel/PortraitBackgroundColor" unique_id=26229883]
-visible = false
-anchors_preset = 0
-offset_right = 125.0
-offset_bottom = 156.0
 mouse_filter = 2
 
 [node name="MarginContainer" type="MarginContainer" parent="Anchor/Panel" unique_id=1648534834]
