@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://xlybt80n1h6f"]
+
+[ext_resource type="Script" uid="uid://2shxwc588hrx" path="res://assets/scripts/items and interactables/portal.gd" id="1_bv26r"]
+[ext_resource type="Texture2D" uid="uid://c0qdr6sa5r5rl" path="res://assets/sprites/items and interactables/portals/Portal.png" id="1_dnb7v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bv26r"]
+atlas = ExtResource("1_dnb7v")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v42ce"]
+atlas = ExtResource("1_dnb7v")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hvnvp"]
+atlas = ExtResource("1_dnb7v")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c47dw"]
+atlas = ExtResource("1_dnb7v")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vffgn"]
+atlas = ExtResource("1_dnb7v")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vfqlm"]
+atlas = ExtResource("1_dnb7v")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hfphn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bv26r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v42ce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hvnvp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c47dw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vffgn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vfqlm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvd0k"]
+size = Vector2(16, 16)
+
+[node name="Portal" type="Area2D" unique_id=795805056]
+script = ExtResource("1_bv26r")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1240805603]
+sprite_frames = SubResource("SpriteFrames_hfphn")
+autoplay = "default"
+frame_progress = 0.3116187
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=360684837]
+shape = SubResource("RectangleShape2D_lvd0k")
+debug_color = Color(0.5921569, 0.40784314, 1, 0.41960785)
+
+[node name="Timers" type="Node" parent="." unique_id=1622465910]
+
+[node name="mov" type="Timer" parent="Timers" unique_id=591610886]
+one_shot = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timers/mov" to="." method="_on_mov_timeout"]

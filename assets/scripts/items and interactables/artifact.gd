@@ -6,8 +6,8 @@ class_name Artifact
 var basic_treasure = preload("res://assets/scenes/items and interactables/treasure/basic_treasure.tscn")
 
 func _ready() -> void:
-	# If the artifact has already been collected, replace it
-	# with a max rarity basic treasure.
+	# If the artifact has already been collected, replace with
+	# a max rarity treasure.
 	if GameManager.artifacts[artifact_tag] == true:
 		var treasure_instance = basic_treasure.instantiate()
 		treasure_instance.global_position = position
@@ -15,8 +15,7 @@ func _ready() -> void:
 		treasure_instance.set_rarity(100)
 		queue_free()
 
-# Upon the player colliding with the key, increase the player's
-# in-level key count accordingly, then remove the key.
+# Set artifact tag to true upon pickup and remove it.
 func _on_pick_up_body_entered(body: Node2D) -> void:
 	if body.name == "Player":
 		AudioManager.play_key_pickup()

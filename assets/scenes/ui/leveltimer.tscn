@@ -17,7 +17,7 @@ one_shot = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1127533920]
 texture = ExtResource("2_83531")
-hframes = 4
+hframes = 5
 
 [node name="Label" type="Label" parent="." unique_id=1554559794]
 offset_left = -170.0

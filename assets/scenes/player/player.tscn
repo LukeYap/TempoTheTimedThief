@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://qyyggl62kiwt" path="res://assets/scripts/player/player.gd" id="1_s027a"]
 [ext_resource type="Shader" uid="uid://buywtbw2ajaof" path="res://assets/miscellaneous/shaders/hitflash.tres" id="1_u84jc"]
+[ext_resource type="Texture2D" uid="uid://53giiabyl2ph" path="res://assets/sprites/ui/Death BG.png" id="2_npq60"]
 [ext_resource type="Texture2D" uid="uid://ch7iaryttm6a1" path="res://assets/sprites/player/Sheets/Idle.png" id="2_xo733"]
 [ext_resource type="Texture2D" uid="uid://boornbnm5g0n0" path="res://assets/sprites/player/Sheets/Attack.png" id="3_ij6fu"]
 [ext_resource type="Texture2D" uid="uid://br21w5sqrb0tu" path="res://assets/sprites/player/Sheets/Move.png" id="3_wg42c"]
@@ -367,7 +368,7 @@ tracks/2/keys = {
 
 [sub_resource type="Animation" id="Animation_npq60"]
 resource_name = "Death"
-length = 4.0
+length = 3.1
 step = 0.05
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -1241,6 +1242,12 @@ animations = [{
 [node name="Player" type="CharacterBody2D" unique_id=1102362985]
 script = ExtResource("1_s027a")
 
+[node name="DeathBG" type="Node2D" parent="." unique_id=2107330972]
+visible = false
+
+[node name="DeathBG" type="Sprite2D" parent="DeathBG" unique_id=781012054]
+texture = ExtResource("2_npq60")
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2139937811]
 material = SubResource("ShaderMaterial_r2ewl")
 position = Vector2(0, -24)
@@ -1345,8 +1352,6 @@ autoplay = "default"
 visible = false
 position = Vector2(0, -24)
 sprite_frames = SubResource("SpriteFrames_hfphn")
-
-[node name="DeathBG" type="Node2D" parent="." unique_id=2107330972]
 
 [connection signal="area_entered" from="Hurtbox" to="." method="_on_hurtbox_area_entered"]
 [connection signal="timeout" from="Timers/BasicAttackCooldown" to="." method="_on_basic_attack_cooldown_timeout"]

@@ -22,7 +22,7 @@ func _ready() -> void:
 		0:
 			leveltimer.start(360)
 		1:
-			leveltimer.start(5)
+			leveltimer.start(360)
 		2:
 			leveltimer.start(360)
 
@@ -45,7 +45,7 @@ func _process(_delta: float) -> void:
 			thirty_left = true
 			var player = get_tree().get_first_node_in_group("player")
 			player.player_cam.start_shaking_that_thang(50.0)
-	if 0 <= leveltimer.time_left and leveltimer.time_left <= 10:
+	if 1 <= leveltimer.time_left and leveltimer.time_left <= 10:
 		heart.frame = 3
 		if ten_left == false:
 			ten_left = true
@@ -59,6 +59,9 @@ func _process(_delta: float) -> void:
 		ten_left = false
 
 func _on_timer_timeout():
+	heart.frame = 4
+	$Label.visible = false
+	
 	var player = get_tree().get_first_node_in_group("player")
 	if is_instance_valid(player):
 		player.die()

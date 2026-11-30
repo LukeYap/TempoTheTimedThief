@@ -424,7 +424,14 @@ func take_damage(amount: int, hazard_pos: Vector2, knockback: float) -> void:
 		
 #================DEATH================
 func die() -> void:
-	# Prevent player from moving during death animation.
+	# Hide everything but the player. Add black background for animation.
+	var back = $"../Back"
+	var front = $"../Front"
+	back.visible = false
+	front.visible = false
+	$DeathBG.visible = true
+	
+	# Prevent player from moving during death animation.	
 	set_physics_process(false)
 	can_move = false
 	animation_player.play("Death")
@@ -432,7 +439,7 @@ func die() -> void:
 	await animation_player.animation_finished
 	
 	# "Kill" player by hiding visibility and disabling hurtbox.
-	visible = false
+	$Sprite2D.visible = false
 	hurtbox.disabled = true
 	
 	# Spawn player death explosion effect.

@@ -1,5 +1,13 @@
 extends Node2D
 
+#================TIME CRYSTALS================
+# Upon collecting a certain level's time crystal, set its tag to True.
+var time_crystals = {
+	# Level 1/Warp Temple Ruins
+	"Lvl 1 Time Crystal": false,
+	# Level 2/Hoonos Galleria
+	"Lvl 2 Time Crystal": false
+}
 #================TREASURE================
 # Permanent treasure count.
 var held_treasure: int = 0		
