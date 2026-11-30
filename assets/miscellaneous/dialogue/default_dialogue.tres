@@ -1,0 +1,66 @@
+[gd_resource type="Resource" script_class="DialogicStyle" format=3 uid="uid://bfr5rp3vqq20x"]
+
+[ext_resource type="PackedScene" uid="uid://cqpb3ie51rwl5" path="res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.tscn" id="1_bvvjq"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_tipmr"]
+[ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="3_jv7u8"]
+[ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="4_f7idv"]
+[ext_resource type="PackedScene" uid="uid://dsbwnp5hegnu3" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn" id="6_vhrg7"]
+[ext_resource type="PackedScene" uid="uid://dhk6j6eb6e3q" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="7_vi2c2"]
+[ext_resource type="PackedScene" uid="uid://lx24i8fl6uo" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn" id="9_7hd3h"]
+[ext_resource type="PackedScene" uid="uid://cy1y14inwkplb" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Portraits/vn_portrait_layer.tscn" id="9_bvvjq"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="10_q8a2x"]
+[ext_resource type="PackedScene" uid="uid://xceqcp52xnle" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbox_Without_Portrait/TextboxWithPortrait/custom_textbox_with_portrait_.tscn" id="10_tipmr"]
+
+[sub_resource type="Resource" id="Resource_r6atc"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("1_bvvjq")
+
+[sub_resource type="Resource" id="Resource_r0wdw"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("3_jv7u8")
+
+[sub_resource type="Resource" id="Resource_loplf"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("4_f7idv")
+
+[sub_resource type="Resource" id="Resource_tipmr"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("9_bvvjq")
+
+[sub_resource type="Resource" id="Resource_jv7u8"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("10_tipmr")
+overrides = {
+"box_panel": "\"res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Textbox/vn_textbox_name_label_panel.tres\"",
+"box_size": "Vector2(350, 80)",
+"name_label_use_global_size": "false",
+"text_use_global_size": "false"
+}
+
+[sub_resource type="Resource" id="Resource_am1h5"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("9_7hd3h")
+
+[sub_resource type="Resource" id="Resource_bvvjq"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("6_vhrg7")
+
+[sub_resource type="Resource" id="Resource_f7idv"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("7_vi2c2")
+
+[resource]
+script = ExtResource("10_q8a2x")
+name = "default_dialogue"
+layer_list = Array[String](["10", "11", "13", "15", "16", "12", "17"])
+layer_info = {
+"": SubResource("Resource_r6atc"),
+"10": SubResource("Resource_r0wdw"),
+"11": SubResource("Resource_loplf"),
+"12": SubResource("Resource_tipmr"),
+"13": SubResource("Resource_am1h5"),
+"15": SubResource("Resource_bvvjq"),
+"16": SubResource("Resource_f7idv"),
+"17": SubResource("Resource_jv7u8")
+}
+metadata/_latest_layer = "12"

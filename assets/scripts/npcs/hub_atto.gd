@@ -35,6 +35,7 @@ func _ready() -> void:
 		await timetable.ready
 		
 	timetable.send_scene_path.connect(_on_scene_chosen)
+	Dialogic.timeline_ended.connect(_on_timeline_ended)
 	
 func _process(_delta: float) -> void:
 	if is_transitioning or is_in_dialogue:
@@ -53,9 +54,10 @@ func start_interaction() -> void:
 
 func end_interaction() -> void:
 	timetable.hide()
-	Dialogic.paused = false
-	Dialogic.end_timeline()
-	timetable.hide()
+	if Dialogic.current_timeline != null:
+		if Dialogic.paused:
+			Dialogic.paused = false
+		Dialogic.end_timeline()
 	is_in_dialogue = false
 	if interacting:
 		arrow.visible = true
@@ -74,6 +76,12 @@ func _on_body_exited(body: Node2D) -> void:
 		if is_in_dialogue:
 			await end_interaction()
 			Dialogic.start("Atto_hub_world", "show_scene")
+			
+func _on_timeline_ended() -> void:
+	is_in_dialogue = false
+	timetable.hide()
+	if interacting:
+		arrow.visible = true
 
 # recieve the scene chosen through the time table!
 # this will eventually be used to dictate what the level is.
