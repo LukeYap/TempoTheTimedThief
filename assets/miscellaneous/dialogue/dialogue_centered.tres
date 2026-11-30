@@ -1,0 +1,73 @@
+[gd_resource type="Resource" script_class="DialogicStyle" format=3 uid="uid://ctsekaata7lie"]
+
+[ext_resource type="PackedScene" uid="uid://cqpb3ie51rwl5" path="res://addons/dialogic/Modules/DefaultLayoutParts/Base_Default/default_layout_base.tscn" id="1_xuiib"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_4q13i"]
+[ext_resource type="PackedScene" uid="uid://c1k5m0w3r40xf" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_FullBackground/full_background_layer.tscn" id="3_h7ebc"]
+[ext_resource type="PackedScene" uid="uid://cn674foxwedqu" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Input/full_advance_input_layer.tscn" id="4_u3nxb"]
+[ext_resource type="PackedScene" uid="uid://dsbwnp5hegnu3" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Glossary/glossary_popup_layer.tscn" id="6_jmcqj"]
+[ext_resource type="PackedScene" uid="uid://dhk6j6eb6e3q" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Choices/vn_choice_layer.tscn" id="7_4p3is"]
+[ext_resource type="PackedScene" uid="uid://cvgf4c6gg0tsy" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_TextInput/text_input_layer.tscn" id="8_bieb4"]
+[ext_resource type="PackedScene" uid="uid://lx24i8fl6uo" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_History/history_layer.tscn" id="9_ccbrc"]
+[ext_resource type="PackedScene" uid="uid://c1j30lgjeornn" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbox_Without_Portrait_Centered/TextboxWithPortrait/custom_textbox_with_portrait_.tscn" id="10_4q13i"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="10_obvgy"]
+
+[sub_resource type="Resource" id="Resource_7yh5o"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("1_xuiib")
+
+[sub_resource type="Resource" id="Resource_d2506"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("3_h7ebc")
+
+[sub_resource type="Resource" id="Resource_o41oq"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("4_u3nxb")
+
+[sub_resource type="Resource" id="Resource_oxay5"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("6_jmcqj")
+
+[sub_resource type="Resource" id="Resource_qhmyy"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("7_4p3is")
+
+[sub_resource type="Resource" id="Resource_1fqtg"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("8_bieb4")
+
+[sub_resource type="Resource" id="Resource_m2by5"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("9_ccbrc")
+
+[sub_resource type="Resource" id="Resource_xuiib"]
+script = ExtResource("2_4q13i")
+scene = ExtResource("10_4q13i")
+overrides = {
+"box_distance": "10.0",
+"box_modulate_custom_color": "Color(1, 1, 1, 1)",
+"box_modulate_global_color": "false",
+"box_panel": "\"res://addons/dialogic/Modules/DefaultLayoutParts/Layer_Textbox_Without_Portrait/default_dialogue_box.tres\"",
+"box_size": "Vector2(550, 80)",
+"custom_normal_font": "\"res://assets/miscellaneous/fonts/merriweather/static/Merriweather_24pt-Bold.ttf\"",
+"name_label_use_global_size": "false",
+"text_custom_color": "Color(1, 0.8666667, 0, 1)",
+"text_use_global_color": "false",
+"text_use_global_size": "false",
+"use_global_fonts": "false"
+}
+
+[resource]
+script = ExtResource("10_obvgy")
+name = "dialogue_centered"
+layer_list = Array[String](["10", "11", "13", "14", "15", "16", "17"])
+layer_info = {
+"": SubResource("Resource_7yh5o"),
+"10": SubResource("Resource_d2506"),
+"11": SubResource("Resource_o41oq"),
+"13": SubResource("Resource_oxay5"),
+"14": SubResource("Resource_qhmyy"),
+"15": SubResource("Resource_1fqtg"),
+"16": SubResource("Resource_m2by5"),
+"17": SubResource("Resource_xuiib")
+}
+metadata/_latest_layer = "17"

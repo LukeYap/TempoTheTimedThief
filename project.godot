@@ -34,8 +34,8 @@ directories/dtl_directory={
 "Atto_hub_world": "res://assets/miscellaneous/dialogue/timelines/Atto_hub_world.dtl"
 }
 layout/style_directory={
-"": "res://assets/miscellaneous/dialogue/default_dialogue.tres",
-"default_dialogue": "res://assets/miscellaneous/dialogue/default_dialogue.tres"
+"default_dialogue": "res://assets/miscellaneous/dialogue/default_dialogue.tres",
+"dialogue_centered": "res://assets/miscellaneous/dialogue/dialogue_centered.tres"
 }
 variables={
 "$TIMELINE": {
@@ -46,8 +46,8 @@ variables={
 "scene": "DEFAULT"
 }
 }
-layout/style_list=["res://assets/miscellaneous/dialogue/default_dialogue.tres"]
-layout/default_style="res://assets/miscellaneous/dialogue/default_dialogue.tres"
+layout/style_list=["res://assets/miscellaneous/dialogue/default_dialogue.tres", "res://assets/miscellaneous/dialogue/dialogue_centered.tres"]
+layout/default_style=""
 glossary/default_case_sensitive=true
 text/letter_speed=0.01
 text/initial_text_reveal_skippable=true

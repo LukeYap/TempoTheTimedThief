@@ -23,10 +23,6 @@ scene = ExtResource("3_jv7u8")
 script = ExtResource("2_tipmr")
 scene = ExtResource("4_f7idv")
 
-[sub_resource type="Resource" id="Resource_tipmr"]
-script = ExtResource("2_tipmr")
-scene = ExtResource("9_bvvjq")
-
 [sub_resource type="Resource" id="Resource_am1h5"]
 script = ExtResource("2_tipmr")
 scene = ExtResource("9_7hd3h")
@@ -60,6 +56,10 @@ overrides = {
 "text_use_global_size": "false"
 }
 
+[sub_resource type="Resource" id="Resource_tipmr"]
+script = ExtResource("2_tipmr")
+scene = ExtResource("9_bvvjq")
+
 [resource]
 script = ExtResource("10_q8a2x")
 name = "default_dialogue"
@@ -74,4 +74,4 @@ layer_info = {
 "16": SubResource("Resource_f7idv"),
 "17": SubResource("Resource_jv7u8")
 }
-metadata/_latest_layer = "17"
+metadata/_latest_layer = "12"
