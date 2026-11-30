@@ -1,0 +1,6 @@
+join Atto leftmost [animation="Slide From Left"]
+Atto: Where would you like to go?
+label show_scene
+leave Atto [animation="Instant Out"]
+if {SceneInfo.scene} != "DEFAULT":
+	{SceneInfo.scene}

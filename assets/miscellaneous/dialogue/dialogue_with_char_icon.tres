@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DialogicStyle" format=3 uid="uid://by42wfoyimbrh"]
+
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="1_mngtt"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="2_dh2e2"]
+
+[sub_resource type="Resource" id="Resource_sbyyr"]
+script = ExtResource("1_mngtt")
+
+[resource]
+script = ExtResource("2_dh2e2")
+name = "dialogue_with_char_icon"
+layer_info = {
+"": SubResource("Resource_sbyyr")
+}
+metadata/_latest_layer = ""
